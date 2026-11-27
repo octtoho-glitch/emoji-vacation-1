@@ -9,8 +9,8 @@ deterministic: the same bytes on every run.
 
 import os
 
-# One emoji, one dream vacation: a desert island.
-TEXT = "🏝️"
+# One emoji, one dream vacation: the money flying away — the real cost of the dream.
+TEXT = "💸"
 
 
 def main() -> None:
